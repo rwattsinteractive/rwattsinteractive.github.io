@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RWATTS Interactive | Mobile Games</title>
+<meta name="description" content="Explore Ginger Nutz, a tap-to-fly arcade adventure for iPhone and iPad from RWATTS Interactive. Preview six worlds and learn how to play.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#101831;font:17px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif}a{color:inherit;text-decoration:none}header,footer,.row,nav,.brand{display:flex;align-items:center;justify-content:space-between}header,footer,section{padding-inline:max(6%,(100% - 1240px)/2)}header{height:82px}.brand{font-size:21px;font-weight:950;line-height:1;letter-spacing:-1px;gap:10px}.brand small{display:block;font-size:9px;letter-spacing:2.1px;margin-top:4px}nav{gap:34px;font-size:15px;font-weight:600}nav a:hover,footer a:hover{color:#5754ed}
+#game{position:relative;isolation:isolate;background:#101935;color:white;min-height:clamp(500px,42vw,680px);display:grid;align-content:center;padding-block:65px;overflow:hidden}
+#game:before,#game:after{content:"";position:absolute;inset:0;z-index:-1}#game:before{width:142%;background:url(ginger.jpg) center 48%/cover}#game:after{background:linear-gradient(90deg,#0a1030fa,#10183cea 23%,#10183c99 40%,transparent 65%)}
+.label{font-size:12px;font-weight:750;letter-spacing:2px;text-transform:uppercase;color:#5447ce}.status{color:#adffdb}.status:before{content:"";display:inline-block;background:#72ffbc;width:8px;height:8px;border-radius:100%;margin-right:10px}h1,h2{line-height:1.04;letter-spacing:-.055em;margin:14px 0}h1{font-size:clamp(60px,7vw,106px)}p{max-width:435px;margin:18px 0 30px}#game p{font-size:clamp(17px,1.45vw,21px);color:#eef2ff;max-width:min(38vw,455px)}.cta{display:inline-flex;align-items:center;gap:22px;background:#acffdb;color:#0c1930;font-weight:700;font-size:16px;border-radius:12px;padding:15px 23px;justify-self:start}.cta:hover{background:white}.cta span{font-size:21px;line-height:1}
+section{padding-block:76px}h2{font-size:clamp(36px,4vw,60px)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 22px;margin-top:28px}button{cursor:pointer;font:inherit;border:0;background:none;padding:0;color:inherit;font-weight:650;text-align:left}img{display:block;width:100%;border-radius:14px}.grid button{min-width:0}.grid img{margin-bottom:12px;transition:transform .2s}.grid button:hover img{transform:translateY(-5px)}.grid span{float:right;color:#5349dc}
+#guide,#studio{display:grid;grid-template-columns:4fr 5fr;gap:5%;background:#f4f6fc}details{border-bottom:1px solid #d1d6e6;padding:17px 0}summary{cursor:pointer;font-weight:650}details p,#studio p{max-width:620px;margin:14px 0;color:#444f68}footer{padding-block:28px;font-size:14px;border-top:1px solid #e3e6ee}#studio{background:white}#studio p{font-size:21px}
+dialog{background:#101831;color:white;border:none;width:min(1080px,96%);padding:16px;border-radius:18px}dialog::backdrop{background:#060a20de}dialog button{padding:8px 12px;font-size:22px}dialog img{max-height:70vh;object-fit:contain}
+@media(max-width:760px){header{height:70px}nav{gap:15px;font-size:13px}.brand{font-size:17px;gap:5px}.brand small{font-size:7px;letter-spacing:1.8px}svg{width:30px}#game{padding:64vw 6% 44px}#game:before{height:75vw;width:100%;background-position:center}#game:after{background:linear-gradient(transparent 39vw,#101935 74vw)}#game p{max-width:100%}h1{font-size:13vw}.grid,#guide,#studio{grid-template-columns:1fr;gap:22px}section{padding-block:48px}footer{font-size:12px}nav a:first-child{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header id="top"><a class="brand" href="#top"><svg width="43" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#5447df"/><path fill="white" d="M8 31l6-21h13c12 0 10 14 2 15l5 8h-9l-6-13h6c3 0 4-4 1-4h-6l-4 15z"/></svg><div>RWATTS<small>INTERACTIVE</small></div></a><nav><a href="#game">Games</a><a href="#guide">How to play</a><a href="#studio">Studio</a></nav></header>
+<main>
+<section id="game"><div class="label status">In development</div><h1>Ginger Nutz</h1><p>Tap to fly, dodge swinging lanterns and chase your best score across 24 levels on iPhone and iPad.</p><a class="cta" href="#worlds">Explore the worlds <span>↓</span></a></section>
+<section id="worlds"><div class="label">Gameplay gallery</div><h2>Inside Ginger Nutz</h2><div class="grid">
+<button type='button'><img src='01-Alien-World.jpg' alt='Ginger Nutz gameplay in Alien World' style='aspect-ratio:1500/690'>Alien World<span aria-hidden='true'>↗</span></button>
+<button type='button'><img src='02-Cali-99.jpg' alt='Ginger Nutz gameplay in Cali ’99' style='aspect-ratio:1500/690'>Cali ’99<span aria-hidden='true'>↗</span></button>
+<button type='button'><img src='03-Convoy-Flats.jpg' alt='Ginger Nutz gameplay in Convoy Flats' style='aspect-ratio:1500/690'>Convoy Flats<span aria-hidden='true'>↗</span></button>
+<button type='button'><img src='04-Cloud-Kingdom.jpg' alt='Ginger Nutz gameplay in Cloud Kingdom' style='aspect-ratio:1500/690'>Cloud Kingdom<span aria-hidden='true'>↗</span></button>
+<button type='button'><img src='05-Dungeon-Realms.jpg' alt='Ginger Nutz gameplay in Dungeon Realms' style='aspect-ratio:1500/690'>Dungeon Realms<span aria-hidden='true'>↗</span></button>
+<button type='button'><img src='06-Haunted-Hollow.jpg' alt='Ginger Nutz gameplay in Haunted Hollow' style='aspect-ratio:1500/690'>Haunted Hollow<span aria-hidden='true'>↗</span></button>
+</div></section>
+<section id="guide"><div><div class="label">Player guide</div><h2>How to play</h2></div><div>
+<details open><summary>How do I fly?</summary><p>Tap Start, then tap anywhere in the play area to flap. Leave a little space between taps to dip under obstacles.</p></details>
+<details><summary>Can I choose my starting level?</summary><p>Yes. Tap Levels on the start screen and pick any of the 24 courses. To switch during a run, pause and choose another level.</p></details>
+<details><summary>What do the pickups do?</summary><p>Collect bonuses to boost your score. A shield protects Ginger from one hit, and a continue lets you extend your run.</p></details>
+<details><summary>Do I need a Game Center account?</summary><p>You can play without signing in. Sign in to Game Center if you’d like to track achievements.</p></details></div></section>
+<section id="studio"><div><div class="label">The studio</div><h2>RWATTS Interactive</h2></div><p>We make mobile games for the few minutes you have between things. In Ginger Nutz, one tap gets you airborne. Finding the rhythm to fly through a whole course takes practice.</p></section>
+</main><footer>© 2026 RWATTS Interactive<a href="#top">Back to top ↑</a></footer>
+<dialog aria-label="Gameplay screenshots"><div class="row"><strong aria-live="polite"></strong><button aria-label="Close">×</button></div><img alt=""><div class="row"><button aria-label="Previous screenshot">←</button><small></small><button aria-label="Next screenshot">→</button></div></dialog>
+<script>
+const gallery=[...document.querySelectorAll('.grid img')],box=document.querySelector('dialog'),[closeBtn,prev,next]=box.querySelectorAll('button')
+let current=0
+function show(i){
+ current=(i+gallery.length)%gallery.length
+ const pic=gallery[current]
+ box.querySelector('img').src=pic.src
+ box.querySelector('img').alt=pic.alt
+ box.querySelector('strong').textContent=pic.nextSibling.textContent
+ box.querySelector('small').textContent=(current+1)+' / '+gallery.length
+}
+gallery.forEach((img,i)=>img.parentNode.onclick=()=>{show(i);box.showModal()})
+closeBtn.onclick=()=>box.close()
+prev.onclick=()=>show(current-1)
+next.onclick=()=>show(current+1)
+box.onkeydown=e=>{if(e.key==='ArrowLeft')prev.click();if(e.key==='ArrowRight')next.click()}
+</script></html>
