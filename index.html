@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RWATTS Interactive | Mobile Games</title>
-<meta name="description" content="Discover Ginger Nutz and ShapeFitz from RWATTS Interactive. Browse gameplay screenshots and learn how to play both mobile games.">
+<meta name="description" content="Discover Ginger Nutz and Shape Fitz from RWATTS Interactive. Browse gameplay screenshots and learn how to play both mobile games.">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#101831;font:17px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif}a{color:inherit;text-decoration:none}header,footer,.row,nav,.brand{display:flex;align-items:center;justify-content:space-between}header,footer,section{padding-inline:max(6%,(100% - 1240px)/2)}header{height:82px}.brand{font-size:21px;font-weight:950;line-height:1;letter-spacing:-1px;gap:10px}.brand small{display:block;font-size:9px;letter-spacing:2.1px;margin-top:4px}nav{gap:34px;font-size:15px;font-weight:600}nav a:hover,footer a:hover{color:#5754ed}
 .label{font-size:12px;font-weight:750;letter-spacing:2px;text-transform:uppercase;color:#5447ce}.status{color:#adffdb}.status:before{content:"";display:inline-block;background:#72ffbc;width:8px;height:8px;border-radius:100%;margin-right:10px}h1,h2{line-height:1.04;letter-spacing:-.055em;margin:14px 0}h1{font-size:clamp(60px,7vw,106px)}p{max-width:435px;margin:18px 0 30px}.cta{display:inline-flex;align-items:center;gap:22px;background:#acffdb;color:#0c1930;font-weight:700;font-size:16px;border-radius:12px;padding:15px 23px;justify-self:start}.cta:hover{background:white}.cta span{font-size:21px;line-height:1}
@@ -13,7 +13,7 @@ dialog{background:#101831;color:white;border:none;width:min(1080px,96%);padding:
 
 #game{background:#101632;color:white;padding-block:48px 58px}
 h1{font-size:clamp(32px,4vw,58px);margin:0 0 30px}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.pair{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}
 article{background:#1c2649;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .art{aspect-ratio:2.32;background:url(ginger.jpg) center/cover}
 .neon{background:radial-gradient(ellipse,#00343d, #000408 72%);display:grid;place-items:center}
@@ -21,8 +21,30 @@ article{background:#1c2649;border-radius:22px;overflow:hidden;display:flex;flex-
 .copy{padding:30px;display:flex;flex-direction:column;flex:1;align-items:flex-start}
 .copy p{margin:0 0 26px;color:#eef1ff;max-width:480px}
 .copy .label{color:#acffdb}.copy h2{font-size:clamp(36px,3.5vw,52px)}
-.cta{margin-top:auto}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px}
+.explore{display:inline-flex;align-items:center;gap:10px;padding:11px 0;font-weight:650;font-size:16px}
+.explore:hover{text-decoration:underline}
+#game a:focus-visible{outline:3px solid white;outline-offset:4px}
+.copy p{max-width:54ch;margin-bottom:20px}
+@media(min-width:761px){
+  article{display:grid;grid-template-columns:42% minmax(0,1fr)}
+  .art{aspect-ratio:auto;min-height:260px}
+  .neon img{width:min(48%,235px)}
+  .copy{justify-content:center;padding:clamp(24px,3vw,44px)}
+}
+@media(max-width:520px){
+  .actions{width:100%;flex-direction:column;gap:6px}
+  .cta{width:100%;justify-content:center;gap:10px;font-size:15px;padding:14px 8px}
+}
+@media(max-width:370px){
+  .download{font-size:14px;gap:5px}
+  .copy .label{letter-spacing:1.3px;font-size:11px}
+}
 #shapefitz{background:#f4f6fc}
+.gallery-download{display:flex;justify-content:center;margin-top:30px}
+.gallery-download .download{justify-content:center;box-shadow:inset 0 0 0 1px #11745b66}
+.gallery-download .download:hover{background:#83efc4}
+.gallery-download .download:focus-visible{outline:3px solid #5447ce;outline-offset:4px}
 #shapefitz .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .grid button{min-width:0}
 .grid img{height:auto}
@@ -32,11 +54,20 @@ h3{font-size:26px;margin:12px 0;letter-spacing:-1px}
 @media(max-width:420px){nav a:last-child{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-<header id="top"><a class="brand" href="#top"><svg width="43" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#5447df"/><path fill="white" d="M8 31l6-21h13c12 0 10 14 2 15l5 8h-9l-6-13h6c3 0 4-4 1-4h-6l-4 15z"/></svg><div>RWATTS<small>INTERACTIVE</small></div></a><nav><a href="#worlds">Ginger Nutz</a><a href="#shapefitz">ShapeFitz</a><a href="#studio">Studio</a></nav></header>
+<header id="top"><a class="brand" href="#top"><svg width="43" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#5447df"/><path fill="white" d="M8 31l6-21h13c12 0 10 14 2 15l5 8h-9l-6-13h6c3 0 4-4 1-4h-6l-4 15z"/></svg><div>RWATTS<small>INTERACTIVE</small></div></a><nav><a href="#shapefitz">Shape Fitz</a><a href="#worlds">Ginger Nutz</a><a href="#studio">Studio</a></nav></header>
 <main><section id="game"><h1>Our mobile games</h1><div class="pair">
+<article><div class="art neon"><img src="shape-icon.png" alt="Amber triangle inside a neon hexagon"></div><div class="copy"><div class="label">ARCADE · AVAILABLE NOW</div><h2>Shape Fitz</h2><p>Watch the spin and tap when the amber shape fits inside the neon outline. How many perfect fits can you string together?</p><div class="actions"><a class="cta download" href="https://apps.apple.com/gb/app/shape-fitz/id6831359784">Download on the App Store <span aria-hidden="true">↗</span></a><a class="explore" href="#shapefitz">Explore Shape Fitz <span>↓</span></a></div></div></article>
 <article><div class="art" role="img" aria-label="Ginger flying under twin moons"></div><div class="copy"><div class="label">Arcade · In development</div><h2>Ginger Nutz</h2><p>Keep Ginger airborne through 24 levels. Dodge swinging lanterns, collect bonuses and chase a new high score.</p><a class="cta" href="#worlds">Explore Ginger Nutz <span>↓</span></a></div></article>
-<article><div class="art neon"><img src="shape-icon.png" alt="Amber triangle inside a neon hexagon"></div><div class="copy"><div class="label">Timing · In development</div><h2>ShapeFitz</h2><p>Watch the spin and tap when the amber shape fits inside the neon outline. How many perfect fits can you string together?</p><a class="cta" href="#shapefitz">Explore ShapeFitz <span>↓</span></a></div></article>
-</div></section><section id="worlds"><div class="label">Gameplay gallery</div><h2>Inside Ginger Nutz</h2><div class="grid">
+</div></section><section id="shapefitz"><div class="label">Gameplay gallery</div><h2>Inside Shape Fitz</h2><div class="grid"><button type="button"><img src="shape-play2.jpg" alt="Shape Fitz Classic screen">Classic<span aria-hidden="true">↗</span></button><button type="button"><img src="shape-sprint2.jpg" alt="Shape Fitz Sprint screen">Sprint<span aria-hidden="true">↗</span></button><button type="button"><img src="shape-challenges.jpg" alt="Shape Fitz Challenges screen">Challenges<span aria-hidden="true">↗</span></button><button type="button"><img src="shape-awards.jpg" alt="Shape Fitz Achievements screen">Achievements<span aria-hidden="true">↗</span></button></div>
+<div class="guide"><h3>How to play Shape Fitz</h3><div>
+<details open><summary>When should I tap?</summary><p>Watch the corners of the amber shape as it rotates. Tap when the whole shape sits inside the outline. The two shapes can be different.</p></details>
+<details><summary>What’s the difference between Fit and Perfect?</summary><p>Both clear the level. A more precise alignment earns a Perfect. Land three Perfects in a row for a 25-point bonus in Classic.</p></details>
+<details><summary>How does Sprint work?</summary><p>You have 60 seconds of active play to score as many points as you can. A miss costs points, so give each spin time to line up.</p></details>
+<details><summary>What are the Daily and Weekly challenges?</summary><p>Try ten shared levels in the Daily challenge or twenty in the Weekly challenge. Open Challenges to play and check the rankings.</p></details>
+</div></div>
+<div class="gallery-download"><a class="cta download" href="https://apps.apple.com/gb/app/shape-fitz/id6831359784">Download on the App Store <span aria-hidden="true">↗</span></a></div>
+</section>
+<section id="worlds"><div class="label">Gameplay gallery</div><h2>Inside Ginger Nutz</h2><div class="grid">
 <button type='button'><img src='01-Alien-World.jpg' alt='Ginger Nutz gameplay in Alien World' style='aspect-ratio:1500/690'>Alien World<span aria-hidden='true'>↗</span></button>
 <button type='button'><img src='02-Cali-99.jpg' alt='Ginger Nutz gameplay in Cali ’99' style='aspect-ratio:1500/690'>Cali ’99<span aria-hidden='true'>↗</span></button>
 <button type='button'><img src='03-Convoy-Flats.jpg' alt='Ginger Nutz gameplay in Convoy Flats' style='aspect-ratio:1500/690'>Convoy Flats<span aria-hidden='true'>↗</span></button>
@@ -48,13 +79,7 @@ h3{font-size:26px;margin:12px 0;letter-spacing:-1px}
 <details><summary>Can I choose my starting level?</summary><p>Yes. Tap Levels on the start screen and pick any of the 24 courses. To switch during a run, pause and choose another level.</p></details>
 <details><summary>What do the pickups do?</summary><p>Collect bonuses to boost your score. A shield protects Ginger from one hit, and a continue lets you extend your run.</p></details>
 <details><summary>Do I need a Game Center account?</summary><p>You can play without signing in. Sign in to Game Center if you’d like to track achievements.</p></details></div></div></section>
-<section id="shapefitz"><div class="label">Gameplay gallery</div><h2>Inside ShapeFitz</h2><div class="grid"><button type="button"><img src="shape-play2.jpg" alt="ShapeFitz Classic screen">Classic<span aria-hidden="true">↗</span></button><button type="button"><img src="shape-sprint2.jpg" alt="ShapeFitz Sprint screen">Sprint<span aria-hidden="true">↗</span></button><button type="button"><img src="shape-challenges.jpg" alt="ShapeFitz Challenges screen">Challenges<span aria-hidden="true">↗</span></button><button type="button"><img src="shape-awards.jpg" alt="ShapeFitz Achievements screen">Achievements<span aria-hidden="true">↗</span></button></div><div class="guide"><h3>How to play ShapeFitz</h3><div>
-<details open><summary>When should I tap?</summary><p>Watch the corners of the amber shape as it rotates. Tap when the whole shape sits inside the outline. The two shapes can be different.</p></details>
-<details><summary>What’s the difference between Fit and Perfect?</summary><p>Both clear the level. A more precise alignment earns a Perfect. Land three Perfects in a row for a 25-point bonus in Classic.</p></details>
-<details><summary>How does Sprint work?</summary><p>You have 60 seconds of active play to score as many points as you can. A miss costs points, so give each spin time to line up.</p></details>
-<details><summary>What are the Daily and Weekly challenges?</summary><p>Try ten shared levels in the Daily challenge or twenty in the Weekly challenge. Open Challenges to play and check the rankings.</p></details>
-</div></div></section>
-<section id="studio"><div><div class="label">The studio</div><h2>RWATTS Interactive</h2></div><p>We make mobile games for the few minutes you have between things. In Ginger Nutz, you tap to find a flying rhythm. In ShapeFitz, the trick is knowing when to wait.</p></section>
+<section id="studio"><div><div class="label">The studio</div><h2>RWATTS Interactive</h2></div><p>We make mobile games for the few minutes you have between things. In Ginger Nutz, you tap to find a flying rhythm. In Shape Fitz, the trick is knowing when to wait.</p></section>
 </main><footer>© 2026 RWATTS Interactive<a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Gameplay screenshots"><div class="row"><strong aria-live="polite"></strong><button aria-label="Close">×</button></div><img alt=""><div class="row"><button aria-label="Previous screenshot">←</button><small></small><button aria-label="Next screenshot">→</button></div></dialog>
 <script>
