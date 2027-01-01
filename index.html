@@ -100,6 +100,64 @@ nav a:last-child{display:inline}
 #studio{gap:14px}
 }
 @media(max-width:400px){nav{gap:12px}nav a:last-child{display:none}}
+
+/* Product profiles */
+.profile{--ink:#0b2441;--accent:#15547a;--base:#edf6fc;background:var(--base);color:var(--ink);padding-block:0}
+#shapefitz{background:var(--base)}
+#worlds{--base:#fff3e0;--ink:#341940;--accent:#8b3a32}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding-block:clamp(50px,6vw,96px)}
+.feature .label{color:var(--accent)}
+.feature h2{font-size:clamp(52px,6.6vw,100px);font-weight:900;margin:18px 0 10px}
+.feature em{display:block;font:bold italic clamp(24px,2.4vw,38px)/1.15 Georgia,serif;color:var(--accent)}
+.feature p{max-width:46ch;margin:20px 0 26px;font-size:clamp(17px,1.35vw,21px)}
+.feature .cta,#studio .cta{background:var(--ink);color:white;border-radius:40px}
+.feature .cta:hover,#studio .cta:hover{background:var(--accent)}
+.visual{aspect-ratio:1.23;overflow:hidden;border-radius:32px;position:relative;isolation:isolate;display:grid;place-items:center;background:radial-gradient(ellipse,#084353,#010816 76%);box-shadow:0 24px 45px -28px #111c4680}
+.visual img{position:absolute;inset:0;border-radius:0;height:100%;object-fit:cover}
+#shapefitz .visual img{inset:17% 0;margin:auto;width:auto;height:66%;mix-blend-mode:screen}
+#shapefitz .visual:before,#shapefitz .visual:after{content:"";position:absolute;width:94%;height:60%;border:1px solid #5ed9ed4a;transform:rotate(-32deg);border-radius:50%;z-index:-1}
+#shapefitz .visual:after{transform:rotate(32deg)}
+.pqlinks{flex-wrap:wrap;align-items:center;gap:8px 20px}
+.pqlinks a{display:inline-flex;align-items:center;gap:7px;padding:6px 0;text-decoration:none;border-bottom:1px solid currentColor}
+.pqlinks a:hover{opacity:.76}
+.pqlinks svg{width:17px;height:17px}
+.profile>.inside{border-top:1px solid #17204b35;border-bottom:0;padding:0}
+.inside>summary{display:flex;justify-content:space-between;align-items:center;list-style:none;padding:21px 0;font-size:19px}
+.inside>summary::-webkit-details-marker{display:none}
+.inside>summary:after{content:"+";font-size:26px}
+.inside[open]>summary:after{content:"−"}
+.inside .guide{padding-bottom:50px}
+.inside .grid{margin-top:10px}
+#pintquest .watch-film{color:inherit;margin-top:8px;padding:12px 0;display:inline-flex;align-items:center;gap:8px;font-size:16px}
+.watch-film:before{content:"▶";font-size:12px;border:1px solid;border-radius:50%;width:26px;text-align:center;line-height:24px}
+#pintquest .actions{gap:4px 22px}
+#pintquest .actions .watch-film{margin:0}
+#preview h3{margin-top:20px}
+#preview .grid{display:flex;gap:22px;max-width:none;overflow:auto;padding:10px 5px 24px;scroll-snap-type:x mandatory;scrollbar-color:#ffcd68 #164d3e}
+#preview .grid button{flex:0 0 clamp(190px,19vw,260px);scroll-snap-align:start}
+#preview .watches button{flex-basis:clamp(150px,14vw,185px)}
+#preview .watches{margin-bottom:24px}
+#preview .watches img{border-radius:23%/19%}
+#film{width:fit-content;max-width:95vw;padding:10px 15px 15px;background:#052f25}
+#film video{display:block;margin:auto;height:min(73vh,174vw);max-width:85vw;border-radius:18px;background:#000}
+#film button{font-size:30px;line-height:1}
+#studio{--ink:#b7ffdf;--accent:#fff;background:radial-gradient(circle at 90% 0%,#302961,transparent 60%),#101632;color:white;align-items:center}
+#studio .label{display:flex;align-items:center;gap:13px;color:#b7ffdf}
+#studio h2{font-size:clamp(42px,5.8vw,88px);line-height:1;margin:22px 0}
+#studio h2 span{display:block;color:#c2baff}
+#studio p{color:#f0efff;margin:0 0 24px;max-width:41ch}
+#studio .cta{color:#101632}
+#studio .actions>a:last-child{text-decoration:underline;text-underline-offset:5px;font-size:16px;font-weight:650}
+@media(max-width:760px){
+.feature{display:flex;flex-direction:column-reverse;gap:30px;align-items:stretch;padding-block:32px}
+.visual{aspect-ratio:1.75;border-radius:22px}
+.feature h2{font-size:clamp(40px,11vw,68px)}
+.feature .cta,#studio .cta{font-size:15px;gap:10px;padding:14px 18px}
+#preview .grid button{min-width:0;flex-basis:min(62vw,235px)}
+#preview .watches button{flex-basis:min(46vw,175px)}
+#studio{grid-template-columns:1fr}
+#studio p{font-size:18px}
+}
 </style>
 <header id="top"><a class="brand" href="#top"><svg width="43" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#5447df"/><path fill="white" d="M8 31l6-21h13c12 0 10 14 2 15l5 8h-9l-6-13h6c3 0 4-4 1-4h-6l-4 15z"/></svg><div>RWATTS<small>INTERACTIVE</small></div></a><nav><a href="#pintquest">PintQuest</a><a href="#shapefitz">Shape Fitz</a><a href="#worlds">Ginger Nutz</a><a href="#studio">Studio</a></nav></header>
 <main>
@@ -108,48 +166,73 @@ nav a:last-child{display:inline}
 <div class="label"><img src="pintquest-icon.webp?v=build2" alt="" width="58" height="58" style="height:auto">iPhone &amp; Apple Watch · In beta</div>
 <h1>PintQuest</h1>
 <em>Find a pub. Plan a walk.</em>
-<p>Pick a starting pub or let PintQuest find the closest one on foot. Choose two to six stops, see the walking time between them and add a route back to the start.</p>
-<a class="cta" href="#preview" id="see-quest">Explore PintQuest <span aria-hidden="true">↓</span></a>
-<div class="pqlinks"><a href="/support-pintquest/">Support</a><a href="/privacy-pintquest/">Privacy policy</a></div>
+<p>Find nearby pubs, choose two to six stops and check the walk between them. Plan a loop or finish near your train station, then follow each stop on iPhone or Apple Watch.</p>
+<div class="actions"><a class="cta" href="#preview" id="see-quest">Explore PintQuest <span aria-hidden="true">↓</span></a><button class="watch-film" type="button" aria-haspopup="dialog">Watch preview · 22s</button></div>
+<div class="pqlinks"><a href="/support-pintquest/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4 3q-1 .5-1 2m0 3v.1"/></svg>Support</a><a href="/privacy-pintquest/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6Z M8 12l3 3 5-6"/></svg>Privacy Policy</a></div>
 </div>
 <img class="cover" src="pintquest-pub.webp" fetchpriority="high" alt="An amber trail winds towards a green corner pub overlooking London.">
 </section>
 <section id="preview"><details style="border:0;padding:0"><summary>Inside PintQuest</summary>
-<div class="grid">
-<button type="button"><img loading="lazy" src="pintquest-discover.webp" alt="PintQuest map and nearby venues in Eltham">Find nearby pubs<span>↗</span></button>
-<button type="button"><img loading="lazy" src="pintquest-route.webp" alt="A three-stop walking loop in Eltham">Plan your route<span>↗</span></button>
-<button type="button"><img loading="lazy" src="pintquest-live.webp" alt="Live Quest with walking directions to the next stop">Follow the walk<span>↗</span></button>
-</div></details></section>
+<h3>On iPhone</h3><div class="grid "><button type="button"><img loading="lazy" src="pintquest-6/map.webp" alt="PintQuest Discover on iPhone">Discover<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/setup.webp" alt="PintQuest Create a Quest on iPhone">Create a Quest<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/route.webp" alt="PintQuest Walking route on iPhone">Walking route<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/live.webp" alt="PintQuest Live Quest on iPhone">Live Quest<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/list.webp" alt="PintQuest Nearby venues on iPhone">Nearby venues<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/day.webp" alt="PintQuest Light mode on iPhone">Light mode<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/appearance.webp" alt="PintQuest Appearance on iPhone">Appearance<span aria-hidden="true">↗</span></button></div>
+<h3>On Apple Watch</h3><div class="grid watches"><button type="button"><img loading="lazy" src="pintquest-6/intro.webp" alt="PintQuest Welcome on Apple Watch">Welcome<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/first.webp" alt="PintQuest First stop on Apple Watch">First stop<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/second.webp" alt="PintQuest Next stop on Apple Watch">Next stop<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/last.webp" alt="PintQuest Last pub on Apple Watch">Last pub<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/return.webp" alt="PintQuest Return walk on Apple Watch">Return walk<span aria-hidden="true">↗</span></button>
+<button type="button"><img loading="lazy" src="pintquest-6/done.webp" alt="PintQuest Quest complete on Apple Watch">Quest complete<span aria-hidden="true">↗</span></button></div></details></section>
 <section id="game"><h2>Our mobile games</h2><div class="pair">
 <article><div class="art neon"><img src="shape-icon.png" alt="Amber triangle inside a neon hexagon"></div><div class="copy"><div class="label">ARCADE · AVAILABLE NOW</div><h2>Shape Fitz</h2><p>Watch the spin and tap when the amber shape fits inside the neon outline. How many perfect fits can you string together?</p><div class="actions"><a class="cta download" href="https://apps.apple.com/gb/app/shape-fitz/id6831359784">Download on the App Store <span aria-hidden="true">↗</span></a><a class="cta" href="#shapefitz">Explore Shape Fitz <span>↓</span></a></div></div></article>
 <article><div class="art" role="img" aria-label="Ginger flying under twin moons"></div><div class="copy"><div class="label">ARCADE · AVAILABLE NOW</div><h2>Ginger Nutz</h2><p>Keep Ginger airborne through 24 levels. Dodge swinging lanterns, collect bonuses and chase a new high score.</p><div class="actions"><a class="cta download" href="https://apps.apple.com/us/app/ginger-nutz/id6838481891">Download on the App Store <span aria-hidden="true">↗</span></a><a class="cta" href="#worlds">Explore Ginger Nutz <span>↓</span></a></div><a class="pilots" href="/ginger-nutz-characters/">Meet the pilots &amp; see all 24 outfit sets →</a></div></article>
-</div></section><section id="shapefitz"><div class="label">Gameplay gallery</div><h2>Inside Shape Fitz</h2><div class="grid"><button type="button"><img src="shape-play2.jpg" alt="Shape Fitz Classic screen">Classic<span aria-hidden="true">↗</span></button><button type="button"><img src="shape-sprint2.jpg" alt="Shape Fitz Sprint screen">Sprint<span aria-hidden="true">↗</span></button><button type="button"><img src="shape-challenges.jpg" alt="Shape Fitz Challenges screen">Challenges<span aria-hidden="true">↗</span></button><button type="button"><img src="shape-awards.jpg" alt="Shape Fitz Achievements screen">Achievements<span aria-hidden="true">↗</span></button></div>
-<div class="guide"><h3>How to play Shape Fitz</h3><div>
+</div></section><section class="profile" id="shapefitz"><div class="feature"><div>
+<div class="label">Arcade · Available now</div><h2>Shape Fitz</h2>
+<em>One spin. One perfect tap.</em>
+<p>Wait for the amber shape to fit inside the neon outline. Build a streak in Classic, race the clock in Sprint or try the daily challenge.</p>
+<div class="actions"><a class="cta download" href="https://apps.apple.com/gb/app/shape-fitz/id6831359784">Download on the App Store <span aria-hidden="true">↗</span></a></div>
+<div class="pqlinks"><a href="https://robwdriving.uk/support-shapefitz/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4 3q-1 .5-1 2m0 3v.1"/></svg>Support</a><a href="https://robwdriving.uk/privacy-shapefitz/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6Z M8 12l3 3 5-6"/></svg>Privacy Policy</a></div></div>
+<div class="visual"><img loading="lazy" src="shape-icon.png" alt="An amber triangle inside a glowing hexagon"></div></div>
+<details class="inside"><summary>Inside Shape Fitz</summary><div class="grid"><button type="button"><img loading="lazy" src="shape-play2.jpg" alt="Shape Fitz Classic screen">Classic<span aria-hidden="true">↗</span></button><button type="button"><img loading="lazy" src="shape-sprint2.jpg" alt="Shape Fitz Sprint screen">Sprint<span aria-hidden="true">↗</span></button><button type="button"><img loading="lazy" src="shape-challenges.jpg" alt="Shape Fitz Challenges screen">Challenges<span aria-hidden="true">↗</span></button><button type="button"><img loading="lazy" src="shape-awards.jpg" alt="Shape Fitz Achievements screen">Achievements<span aria-hidden="true">↗</span></button></div><div class="guide"><h3>How to play Shape Fitz</h3><div>
 <details open><summary>When should I tap?</summary><p>Watch the corners of the amber shape as it rotates. Tap when the whole shape sits inside the outline. The two shapes can be different.</p></details>
 <details><summary>What’s the difference between Fit and Perfect?</summary><p>Both clear the level. A more precise alignment earns a Perfect. Land three Perfects in a row for a 25-point bonus in Classic.</p></details>
 <details><summary>How does Sprint work?</summary><p>You have 60 seconds of active play to score as many points as you can. A miss costs points, so give each spin time to line up.</p></details>
 <details><summary>What are the Daily and Weekly challenges?</summary><p>Try ten shared levels in the Daily challenge or twenty in the Weekly challenge. Open Challenges to play and check the rankings.</p></details>
 </div></div>
-<div class="gallery-download"><a class="cta download" href="https://apps.apple.com/gb/app/shape-fitz/id6831359784">Download on the App Store <span aria-hidden="true">↗</span></a></div>
-</section>
-<section id="worlds"><div class="label">Gameplay gallery</div><h2>Inside Ginger Nutz</h2><p><a class="cta" href="/ginger-nutz-characters/">See the character outfits <span aria-hidden="true">→</span></a></p><div class="grid">
-<button type='button'><img src='01-Alien-World.jpg' alt='Ginger Nutz gameplay in Alien World' style='aspect-ratio:1500/690'>Alien World<span aria-hidden='true'>↗</span></button>
-<button type='button'><img src='02-Cali-99.jpg' alt='Ginger Nutz gameplay in Cali ’99' style='aspect-ratio:1500/690'>Cali ’99<span aria-hidden='true'>↗</span></button>
-<button type='button'><img src='03-Convoy-Flats.jpg' alt='Ginger Nutz gameplay in Convoy Flats' style='aspect-ratio:1500/690'>Convoy Flats<span aria-hidden='true'>↗</span></button>
-<button type='button'><img src='04-Cloud-Kingdom.jpg' alt='Ginger Nutz gameplay in Cloud Kingdom' style='aspect-ratio:1500/690'>Cloud Kingdom<span aria-hidden='true'>↗</span></button>
-<button type='button'><img src='05-Dungeon-Realms.jpg' alt='Ginger Nutz gameplay in Dungeon Realms' style='aspect-ratio:1500/690'>Dungeon Realms<span aria-hidden='true'>↗</span></button>
-<button type='button'><img src='06-Haunted-Hollow.jpg' alt='Ginger Nutz gameplay in Haunted Hollow' style='aspect-ratio:1500/690'>Haunted Hollow<span aria-hidden='true'>↗</span></button>
-</div>
-<div class="gallery-download"><a class="cta download" href="https://apps.apple.com/us/app/ginger-nutz/id6838481891">Download on the App Store <span aria-hidden="true">↗</span></a></div>
-<p><a style="text-decoration:underline" href="/support-gingernutz/">Ginger Nutz Support</a> · <a style="text-decoration:underline" href="/privacy-gingernutz/">Privacy Policy</a></p>
-<div class="guide"><h3>How to play Ginger Nutz</h3><div><details open><summary>How do I fly?</summary><p>Tap Start, then tap anywhere in the play area to flap. Leave a little space between taps to dip under obstacles.</p></details>
+</details></section>
+<section class="profile" id="worlds"><div class="feature"><div>
+<div class="label">Arcade · Available now</div><h2>Ginger Nutz</h2>
+<em>Tap to fly. Glide between taps.</em>
+<p>Guide Ginger through 24 courses, from Alien World to Haunted Hollow. Duck under lanterns, pick up shields and see how far you can fly.</p>
+<div class="actions"><a class="cta download" href="https://apps.apple.com/us/app/ginger-nutz/id6838481891">Download on the App Store <span aria-hidden="true">↗</span></a><a href="/ginger-nutz-characters/" style="font-weight:700;text-decoration:underline;text-underline-offset:4px">Meet the pilots →</a></div>
+<div class="pqlinks"><a href="/support-gingernutz/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4 3q-1 .5-1 2m0 3v.1"/></svg>Support</a><a href="/privacy-gingernutz/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6Z M8 12l3 3 5-6"/></svg>Privacy Policy</a></div></div>
+<div class="visual"><img loading="lazy" src="ginger.jpg" alt="Ginger soaring above a mountain landscape"></div></div>
+<details class="inside"><summary>Inside Ginger Nutz</summary><div class="grid">
+<button type='button'><img loading="lazy" src='01-Alien-World.jpg' alt='Ginger Nutz gameplay in Alien World' style='aspect-ratio:1500/690'>Alien World<span aria-hidden='true'>↗</span></button>
+<button type='button'><img loading="lazy" src='02-Cali-99.jpg' alt='Ginger Nutz gameplay in Cali ’99' style='aspect-ratio:1500/690'>Cali ’99<span aria-hidden='true'>↗</span></button>
+<button type='button'><img loading="lazy" src='03-Convoy-Flats.jpg' alt='Ginger Nutz gameplay in Convoy Flats' style='aspect-ratio:1500/690'>Convoy Flats<span aria-hidden='true'>↗</span></button>
+<button type='button'><img loading="lazy" src='04-Cloud-Kingdom.jpg' alt='Ginger Nutz gameplay in Cloud Kingdom' style='aspect-ratio:1500/690'>Cloud Kingdom<span aria-hidden='true'>↗</span></button>
+<button type='button'><img loading="lazy" src='05-Dungeon-Realms.jpg' alt='Ginger Nutz gameplay in Dungeon Realms' style='aspect-ratio:1500/690'>Dungeon Realms<span aria-hidden='true'>↗</span></button>
+<button type='button'><img loading="lazy" src='06-Haunted-Hollow.jpg' alt='Ginger Nutz gameplay in Haunted Hollow' style='aspect-ratio:1500/690'>Haunted Hollow<span aria-hidden='true'>↗</span></button>
+</div><div class="guide"><h3>How to play Ginger Nutz</h3><div><details open><summary>How do I fly?</summary><p>Tap Start, then tap anywhere in the play area to flap. Leave a little space between taps to dip under obstacles.</p></details>
 <details><summary>Can I choose my starting level?</summary><p>Yes. Tap Levels on the start screen and pick any of the 24 courses. To switch during a run, pause and choose another level.</p></details>
 <details><summary>What do the pickups do?</summary><p>Collect bonuses to boost your score. A shield protects Ginger from one hit, and a continue lets you extend your run.</p></details>
-<details><summary>Do I need a Game Center account?</summary><p>You can play without signing in. Sign in to Game Center if you’d like to track achievements.</p></details></div></div></section>
-<section id="studio"><div><div class="label">The studio</div><h2>RWATTS Interactive</h2></div><div><p>We make apps and games for iPhone. Plan a walk with PintQuest, take flight in Ginger Nutz or put your timing to the test in Shape Fitz.</p><p><a class="studio-social" href="https://www.tiktok.com/@rwattsgames" target="_blank" rel="noopener noreferrer">Find us on TikTok @rwattsgames</a></p></div></section>
-</main><footer>© 2026 RWATTS Interactive<a href="#top">Back to top ↑</a></footer>
+<details><summary>Do I need a Game Center account?</summary><p>You can play without signing in. Sign in to Game Center if you’d like to track achievements.</p></details></div></div></details></section>
+<section id="studio"><div><div class="label"><svg width="43" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#5447df"/><path fill="white" d="M8 31l6-21h13c12 0 10 14 2 15l5 8h-9l-6-13h6c3 0 4-4 1-4h-6l-4 15z"/></svg>The studio</div><h2>RWATTS <span>Interactive</span></h2></div>
+<div><p>We make apps and games for iPhone and Apple Watch. Plan a walk with PintQuest, time a perfect fit in Shape Fitz or take Ginger on a flight through 24 worlds.</p>
+<div class="actions"><a class="cta" href="https://www.tiktok.com/@rwattsgames" target="_blank" rel="noopener noreferrer">TikTok @rwattsgames <span aria-hidden="true">↗</span></a><a href="mailto:rwattsinteractive@gmail.com">Email the studio</a></div></div></section>
+</main><footer>© 2027 RWATTS Interactive<a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="App screenshots"><div class="row"><strong aria-live="polite"></strong><button aria-label="Close">×</button></div><img alt=""><div class="row"><button aria-label="Previous screenshot">←</button><small></small><button aria-label="Next screenshot">→</button></div></dialog>
+<dialog id="film" aria-label="PintQuest video preview"><div class="row"><strong>PintQuest</strong><button aria-label="Close video">×</button></div><video playsinline controls preload="none" poster="pintquest-6/map.webp" src="pintquest-6/preview.mp4" aria-label="Silent walkthrough of nearby venues, Quest planning and walking directions"></video></dialog>
 <script>
+const film=document.querySelector('#film'),video=film.querySelector('video')
+document.querySelector('.watch-film').onclick=()=>{film.showModal();video.play().catch(()=>{})}
+film.querySelector('button').onclick=()=>film.close()
+film.onclose=()=>video.pause()
+
 if(location.hash==='#ginger-nutz-characters')location.replace('/ginger-nutz-characters/')
 const preview=document.querySelector('#preview details')
 if(location.hash==='#preview')preview.open=true
@@ -170,4 +253,5 @@ prev.onclick=()=>show(current-1)
 next.onclick=()=>show(current+1)
 box.onkeydown=e=>{if(e.key==='ArrowLeft')prev.click();if(e.key==='ArrowRight')next.click()}
 </script></html>
+
 
